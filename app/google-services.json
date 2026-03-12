@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "429735481587",
+    "project_id": "eventosya-51fda",
+    "storage_bucket": "eventosya-51fda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:429735481587:android:fb6e6ccc64443c8e40a786",
+        "android_client_info": {
+          "package_name": "com.example.eventosya"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "429735481587-qmgd78mr04vt2ovg4vndha53lss10jq3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.eventosya",
+            "certificate_hash": "b022bfd185f132385ac064d950bf4674494fbbc0"
+          }
+        },
+        {
+          "client_id": "429735481587-8hqvr65afsbqigc7bmnfeghir3k37v4r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiX49udd6sFFI_kMxTMsEAYEA3k1ta9iY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "429735481587-8hqvr65afsbqigc7bmnfeghir3k37v4r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

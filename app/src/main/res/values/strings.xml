@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">eventosYa</string>
+    <string name="login_title">eventosYA</string>
+    <string name="login_subtitle">Inicia sesión para continuar</string>
+    <string name="email_label">Correo electrónico</string>
+    <string name="password_label">Contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="or_continue_with">o continúa con</string>
+    <string name="google_sign_in">Continuar con Google</string>
+    <string name="no_account">¿No tienes cuenta?</string>
+    <string name="register_here">Regístrate</string>
+    <string name="error_empty_fields">Completa todos los campos</string>
+    <string name="error_google_invalid">Credencial de Google no válida</string>
+
+    <!-- Admin Strings -->
+    <string name="admin_dashboard">Dashboard Admin</string>
+    <string name="admin_events">Eventos</string>
+    <string name="admin_tickets">Tickets</string>
+    <string name="admin_profile">Perfil</string>
+    <string name="no_events_created">No hay eventos creados</string>
+    <string name="select_event_detail">Selecciona un evento para ver detalles</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="dynamic_color">Color Dinámico</string>
+    <string name="dynamic_color_desc">Colores basados en el fondo de pantalla</string>
+    <string name="high_contrast">Alto Contraste</string>
+    <string name="high_contrast_desc">Mejora la legibilidad visual</string>
+</resources>
